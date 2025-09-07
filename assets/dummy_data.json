@@ -1,0 +1,190 @@
+{
+  "categories": [
+    {
+      "name": "Furniture",
+      "products": [
+        {
+          "id": 17,
+          "name": "Wooden Chair",
+          "price": 59.99,
+          "image": "https://www.ikea.com/eg/en/images/products/naemmaroe-chair-outdoor-foldable-light-brown-stained__1138756_pe880056_s5.jpg?f=s"
+        },
+        {
+          "id": 18,
+          "name": "Modern Sofa",
+          "price": 399.99,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25yF33NYU6dZnYfzHMYy6C5bn6MayJHGWGA&s"
+        },
+        {
+          "id": 19,
+          "name": "Dining Table",
+          "price": 299.99,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo1gIfUJuyasNi5GrUeH1JJRIh3Bj1_ZpMcw&s"
+        },
+        {
+          "id": 20,
+          "name": "Bookshelf",
+          "price": 149.99,
+          "image": "https://assets.kmart.com.au/transform/37ef0209-00f7-4971-b095-fa5878471aec/43114627-1?io=transform:fit,width:3840,height:3840&quality=90"
+        },
+        {
+          "id": 21,
+          "name": "Office Desk",
+          "price": 199.99,
+          "image": "https://img.uline.com/is/image/uline/H-11242GR_7?$ZoomHD$"
+        },
+        {
+          "id": 22,
+          "name": "Bed Frame",
+          "price": 499.99,
+          "image": "https://cdn.shopify.com/s/files/1/0181/1795/files/Block_4.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Groceries",
+      "products": [
+        {
+          "id": 25,
+          "name": "Organic Apples",
+          "price": 4.99,
+          "image": "https://www.theproducemoms.com/wp-content/uploads/2020/04/IMG_6964.jpg"
+        },
+        {
+          "id": 26,
+          "name": "Bananas",
+          "price": 2.99,
+          "image": "https://cdn11.bigcommerce.com/s-kc25pb94dz/images/stencil/1280w/products/188/602/1-Bunch-Bananas__30199.1650549450.jpg"
+        },
+        {
+          "id": 27,
+          "name": "Almond Milk",
+          "price": 3.49,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHAewhogDNsNIRyzIsNVb3YJ2Lvag3U44MTw&s"
+        },
+        {
+          "id": 28,
+          "name": "Olive Oil",
+          "price": 7.99,
+          "image": "https://www.tatasimplybetter.com/cdn/shop/files/DSC09606_2048x.jpg?v=1734608321"
+        },
+        {
+          "id": 29,
+          "name": "Brown Rice",
+          "price": 5.99,
+          "image": "https://domf5oio6qrcr.cloudfront.net/medialibrary/6234/conversions/e36f5dc7-eb31-45f8-b2cf-c5e0483ef0ff-thumb.jpg"
+        },
+        {
+          "id": 31,
+          "name": "Peanut Butter",
+          "price": 3.99,
+          "image": "https://perfectsnacks.com/cdn/shop/articles/shutterstock_1550625911.jpg?v=1717833130"
+        }
+      ]
+    },
+    {
+      "name": "Decoration",
+      "products": [
+        {
+          "id": 33,
+          "name": "Wall Painting",
+          "price": 59.99,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToeObBTn-2IT_maUAIIwADnxsq1D_VXND7oQ&s"
+        },
+        {
+          "id": 34,
+          "name": "Decorative Vase",
+          "price": 29.99,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6NPjh416UPgcnPt6tk4DGiZdxXK0U6l-1uQ&s"
+        },
+        {
+          "id": 35,
+          "name": "Table Lamp",
+          "price": 39.99,
+          "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/51/2974231/1.jpg?8013"
+        },
+        {
+          "id": 38,
+          "name": "Clock",
+          "price": 19.99,
+          "image": "https://m.media-amazon.com/images/I/81UT+Whg3GL._AC_SL1500_.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kitchen",
+      "products": [
+        {
+          "id": 41,
+          "name": "Stainless Steel Pan",
+          "price": 34.99,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgkYexImL4OhQtonok8W0ccxaKmWAT5UBpRA&s"
+        },
+        {
+          "id": 42,
+          "name": "Knife Set",
+          "price": 59.99,
+          "image": "https://cutleryandmore.com/cdn/shop/products/46613.jpg?v=1741207934"
+        },
+        {
+          "id": 43,
+          "name": "Cutting Board",
+          "price": 14.99,
+          "image": "https://assets.katogroup.eu/i/katogroup/IC438452_02_il-cucinino"
+        },
+        {
+          "id": 44,
+          "name": "Cooking Pot",
+          "price": 49.99,
+          "image": "https://assets.manufactum.de/p/010/010223/10223_01.jpg/cooking-pot-copper-core.jpg"
+        },
+        {
+          "id": 47,
+          "name": "Coffee Maker",
+          "price": 89.99,
+          "image": "https://www.americanheritage.ph/cdn/shop/products/AHCM-6275-01.jpg?v=1625638410"
+        }
+      ]
+    },
+    {
+      "name": "Laptops",
+      "products": [
+        {
+          "id": 49,
+          "name": "MacBook Pro",
+          "price": 1299.99,
+          "image": "https://lh4.googleusercontent.com/proxy/tTq7ZIa9kGqFXp8Lai5whmYrqkenj4HELGFX7-uepz4PYIPGu-VA8s6sbZVEBLfCw6nEraNjC88s_9VpgYaP595Q-y3tCmGOxYL5q40Z1LZvSlWzodZMmdIimhI9cZ1LzG3JVQ"
+        },
+        {
+          "id": 50,
+          "name": "Dell XPS 13",
+          "price": 999.99,
+          "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc4/Dell-XPS-13-9340-laptop.JPG"
+        },
+        {
+          "id": 51,
+          "name": "HP Spectre x360",
+          "price": 1099.99,
+          "image": "https://egyptlaptop.com/images/HP%20Spectre%20x360%2014-EF2013DX/HP-Spectre-x360.webp?1747575114711"
+        }
+      ]
+    },
+    {
+      "name": "Smartphones",
+      "products": [
+        {
+          "id": 57,
+          "name": "iPhone 14 Pro",
+          "price": 999.99,
+          "image": "https://m.media-amazon.com/images/I/61HHS0HrjpL._UF1000,1000_QL80_.jpg"
+        },
+        {
+          "id": 58,
+          "name": "Samsung Galaxy S23",
+          "price": 899.99,
+          "image": "https://r2media.horizondm.com/magefan_blog/samsung-s23-ultra-_12_256_-pantom-black-1.jpg"
+        }
+      ]
+    }
+  ]
+}
